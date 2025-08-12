@@ -12,7 +12,7 @@ import {
 } from '@/components/ui/sidebar';
 import { type NavItem } from '@/types';
 import { Link } from '@inertiajs/vue3';
-import { LayoutGrid,Contact } from 'lucide-vue-next';
+import { Contact, LayoutGrid } from 'lucide-vue-next';
 import AppLogo from './AppLogo.vue';
 
 const mainNavItems: NavItem[] = [
@@ -22,9 +22,9 @@ const mainNavItems: NavItem[] = [
         icon: LayoutGrid
     },
     {
-        title:'Users',
-        href:'/user',
-        icon:Contact,
+        title: 'Users',
+        href: '/user',
+        icon: Contact
     }
 ];
 
